@@ -1,0 +1,14 @@
+torch>=2.0
+torchvision
+transformers>=4.30
+tokenizers
+huggingface-hub
+numpy
+scikit-learn
+pillow
+tqdm
+regex
+requests
+pyyaml
+seqeval
+openai

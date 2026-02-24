@@ -1,0 +1,33 @@
+[INFO] Logging to logs/seed45.log
+[INFO] Working dir: /workspace/ancor-private/pipeline/pipeline/anchor-guided-collaborative-grounding
+[INFO] SEED=45
+[INFO] Command: compat wrapper via run_train.sh
+[INFO] Starting training: main_train.py (compat wrapper)
+[INFO] Using seed=45
+oading weights: 100%|██████████| 389/389 [00:00<00:00, 5624.19it/s, Materializing param=encoder.layer.23.output.dense.weight]
+[1mRobertaModel LOAD REPORT[0m from: roberta-large
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING[3m	:those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.[0m
+[Epoch 0] Loss=0.3907 | Dev P=1.000 R=0.673 F1=0.805
+  ✅ Best model saved at best_model_45.pt
+[Epoch 1] Loss=0.2595 | Dev P=1.000 R=0.686 F1=0.814
+  ✅ Best model saved at best_model_45.pt
+[Epoch 2] Loss=0.2359 | Dev P=1.000 R=0.633 F1=0.775
+[Epoch 3] Loss=0.2032 | Dev P=1.000 R=0.690 F1=0.817
+  ✅ Best model saved at best_model_45.pt
+[Epoch 4] Loss=0.1764 | Dev P=1.000 R=0.698 F1=0.822
+  ✅ Best model saved at best_model_45.pt
+[Epoch 5] Loss=0.1450 | Dev P=1.000 R=0.697 F1=0.822
+[TEST] P=1.000 R=0.697 F1=0.821
